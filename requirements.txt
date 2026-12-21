@@ -1,2 +1,2 @@
-pymem==1.12.1
+pymem
 pyinstaller==6.10.0
